@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Tidak Ditemukan</title>
+</head>
+<body>
+<h1>404 - Data Tidak Ditemukan</h1>
+<p th:text="${errorMessage}">Mahasiswa tidak ditemukan.</p>
+<a th:href="@{/templates/mahasiswa}">Kembali ke Daftar Mahasiswa</a>
+</body>
+</html>
